@@ -1,0 +1,68 @@
+[
+  {
+    "id": 0,
+    "question": "Jika pensiunan sakit / berhalangan, Bolehkah diwakilkan ?",
+    "answer": "Boleh diwakilkan, namun harus melampirkan surat kuasa yang di tandatangani oleh nasabah sebagai pemberi kuasa, perwakilan, dan pak keuchik",
+    "category": "Taspen"
+  },
+  {
+    "id": 1,
+    "question": "Siapa saja yang boleh mewakilkan pengambilan dana pensiun ketika nasabah pensiun telah meninggal ?",
+    "answer": "istri, suami, dan anak under 20 tahun",
+    "category": "Taspen"
+  },
+  {
+    "id": 2,
+    "question": "Jika nasabah sudah melakukan autentikasi namun saldo tetap tidak tampak di pospay ?",
+    "answer": "Kemungkinan gagal sinkron data, maka masuk web otentikasi.posindonesia.co.id > Asabri Kode Otentifikasi > Push Data > Masukkan Nomor Pensiun",
+    "category": "Taspen"
+  },
+  {
+    "id": 3,
+    "question ": "Jika nasabah pensiun taspen tidak mengambil gaji dalam jangka waktu tertentu ?",
+    "answer": "Maka kemungkinan besar, nomor rekening nasabah akan di blok ",
+    "category": "Taspen"
+  },
+  {
+    "id": 4,
+    "question ": "Berapa lama tenggat waktu sehingga nomor rekening akan di blok ",
+    "answer": "menurut keterangan dari pihak taspen apabila dalam jangka waktu 3 bulan belum mengambil gaji maka norek akan di blok",
+    "category": "Taspen"
+  },
+  {
+    "id": 5,
+    "question ": "Bisakah nomor rekening di aktifkan kembali ?",
+    "answer": "Iya bisa !, Nomor rekening bisa di aktifkan kembali dengan melakukan pengajuan ke taspen dengan mengikuti prosedur yang ada serta melengkapi berkas berkas.",
+    "category": "Taspen"
+  },
+  {
+    "id": 6,
+    "question ": "Dimana saya dapat menemukan berkas pengaktifan rekening kembali ? ",
+    "answer": "Dokumen berkas pendukung untuk pengaktifan rekening kembali dapat di unduh pada link👇",
+    "category": "Taspen"
+  },
+  {
+    "id": 7,
+    "question ": "Jika nasabah pensiun Asabri tidak mengambil gaji dalam jangka waktu tertentu ?",
+    "answer": "Maka kemungkinan besar, nomor rekening nasabah akan di blok ",
+    "category": "asabri"
+  },
+  {
+    "id": 8,
+    "question ": "Berapa lama tenggat waktu sehingga nomor rekening akan di blok ",
+    "answer": "menurut keterangan dari pihak taspen apabila dalam jangka waktu 3 bulan belum mengambil gaji maka norek akan di blok",
+    "category": "asabri"
+  },
+  {
+    "id": 9,
+    "question ": "Jika Pensiunan meninggal dan almarhum meninggalkan kredit yang berimbas pada pemotongan dana pensiunnya ",
+    "answer": "ahli waris harus membuatkan BA Pengembalian Kredit oleh pihak pos",
+    "category": "Taspen"
+  },
+  {
+    "id": 10,
+    "question ": "Bagaimana cara mengalihkan gaji pensiun kepada penerima waris",
+    "answer": "dengan pengurusan 10 item dokumen, dapat di download👇",
+    "category": "Taspen"
+  }
+]
