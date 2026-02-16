@@ -1,4 +1,4 @@
-import { Search, X } from "lucide-react"; // Gunakan library ikon seperti Lucide
+import { Search, X } from "lucide-react";
 
 interface SearchProps {
   value: string;
@@ -7,7 +7,7 @@ interface SearchProps {
 
 const SearchBox = ({ value, onChange }: SearchProps) => {
   return (
-    <div className="relative w-full mx-5 sm:w-64 md:w-80 group ">
+    <div className="relative w-full sm:w-64 md:w-80 group ">
       {/* Ikon Lup di Kiri */}
       <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
         <Search className="h-5 w-5 text-slate-400 group-focus-within:text-amber-500" />
@@ -20,6 +20,7 @@ const SearchBox = ({ value, onChange }: SearchProps) => {
         placeholder="Cari info gaji pensiun..."
         value={value}
         onChange={(e) => onChange(e.target.value)}
+        aria-label="Cari info gaji pensiun"
       />
 
       {/* Tombol Clear (X) - Hanya muncul jika ada teks */}
@@ -27,6 +28,7 @@ const SearchBox = ({ value, onChange }: SearchProps) => {
         <button
           onClick={() => onChange("")}
           className="absolute inset-y-0 right-0 pr-3 flex items-center hover:text-red-500 text-slate-400"
+          aria-label="Clear search"
         >
           <X className="h-5 w-5" />
         </button>

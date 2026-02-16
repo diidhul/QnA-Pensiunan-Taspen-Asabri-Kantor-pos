@@ -19,49 +19,49 @@
   },
   {
     "id": 3,
-    "question ": "Jika nasabah pensiun taspen tidak mengambil gaji dalam jangka waktu tertentu ?",
+    "question": "Jika nasabah pensiun taspen tidak mengambil gaji dalam jangka waktu tertentu ?",
     "answer": "Maka kemungkinan besar, nomor rekening nasabah akan di blok ",
     "category": "Taspen"
   },
   {
     "id": 4,
-    "question ": "Berapa lama tenggat waktu sehingga nomor rekening akan di blok ",
+    "question": "Berapa lama tenggat waktu sehingga nomor rekening akan di blok ",
     "answer": "menurut keterangan dari pihak taspen apabila dalam jangka waktu 3 bulan belum mengambil gaji maka norek akan di blok",
     "category": "Taspen"
   },
   {
     "id": 5,
-    "question ": "Bisakah nomor rekening di aktifkan kembali ?",
+    "question": "Bisakah nomor rekening di aktifkan kembali ?",
     "answer": "Iya bisa !, Nomor rekening bisa di aktifkan kembali dengan melakukan pengajuan ke taspen dengan mengikuti prosedur yang ada serta melengkapi berkas berkas.",
     "category": "Taspen"
   },
   {
     "id": 6,
-    "question ": "Dimana saya dapat menemukan berkas pengaktifan rekening kembali ? ",
+    "question": "Dimana saya dapat menemukan berkas pengaktifan rekening kembali ? ",
     "answer": "Dokumen berkas pendukung untuk pengaktifan rekening kembali dapat di unduh pada link👇",
     "category": "Taspen"
   },
   {
     "id": 7,
-    "question ": "Jika nasabah pensiun Asabri tidak mengambil gaji dalam jangka waktu tertentu ?",
+    "question": "Jika nasabah pensiun Asabri tidak mengambil gaji dalam jangka waktu tertentu ?",
     "answer": "Maka kemungkinan besar, nomor rekening nasabah akan di blok ",
     "category": "asabri"
   },
   {
     "id": 8,
-    "question ": "Berapa lama tenggat waktu sehingga nomor rekening akan di blok ",
+    "question": "Berapa lama tenggat waktu sehingga nomor rekening akan di blok ",
     "answer": "menurut keterangan dari pihak taspen apabila dalam jangka waktu 3 bulan belum mengambil gaji maka norek akan di blok",
     "category": "asabri"
   },
   {
     "id": 9,
-    "question ": "Jika Pensiunan meninggal dan almarhum meninggalkan kredit yang berimbas pada pemotongan dana pensiunnya ",
+    "question": "Jika Pensiunan meninggal dan almarhum meninggalkan kredit yang berimbas pada pemotongan dana pensiunnya ",
     "answer": "ahli waris harus membuatkan BA Pengembalian Kredit oleh pihak pos",
     "category": "Taspen"
   },
   {
     "id": 10,
-    "question ": "Bagaimana cara mengalihkan gaji pensiun kepada penerima waris",
+    "question": "Bagaimana cara mengalihkan gaji pensiun kepada penerima waris",
     "answer": "dengan pengurusan 10 item dokumen, dapat di download👇",
     "category": "Taspen"
   }

@@ -8,17 +8,17 @@ type Props = {
 
 const Card = ({ question, answer, category }: Props) => {
   return (
-    <div className="mx-5 sm:w-64 md:w-80 group bg-amber-50 rounded-2xl p-2 shadow-2xl space-y-2">
+    <div className="relative w-full sm:w-64 md:w-80 group bg-amber-50 rounded-2xl p-2 shadow-2xl space-y-2">
       {/* Question */}
       <div className="bg-blue-200 rounded-xl p-2 min-h-[80px]">
-        <p className="text-md sm:text-md font-semibold text-center wrap-break-words">
+        <p className="text-md sm:text-md font-semibold text-center break-words">
           {question}
         </p>
       </div>
 
       {/* Answer */}
       <div className="h-auto bg-blue-200 rounded-xl flex items-center justify-center">
-        <p className="text-clip text-sm sm:text-md font-medium">{answer}</p>
+        <p className="text-sm sm:text-md font-medium break-words">{answer}</p>
       </div>
 
       {/* Category */}
